@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "T": {
+      "item": "northstar:titanium_sheet"
+    },
+    "I": {
+      "item": "northstar_beyond:iridium_ingot"
+    }
+  },
+  "result": {
+    "item": "northstar_beyond:iridium_nozzle"
+  }
+}

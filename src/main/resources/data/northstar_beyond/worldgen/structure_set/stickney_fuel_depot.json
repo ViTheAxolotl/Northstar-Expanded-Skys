@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "northstar_beyond:stickney_fuel_depot",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 6,
+    "salt": 81923404
+  }
+}

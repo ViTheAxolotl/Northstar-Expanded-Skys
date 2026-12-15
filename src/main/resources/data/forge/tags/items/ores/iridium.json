@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:phobos_iridium_ore",
+    "northstar_beyond:phobos_deep_iridium_ore",
+    "northstar_beyond:deimos_iridium_ore"
+  ]
+}

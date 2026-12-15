@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "northstar_beyond:raw_iridium"
+  },
+  "result": "northstar_beyond:iridium_ingot",
+  "experience": 1.0,
+  "cookingtime": 100
+}

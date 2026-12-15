@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "northstar_beyond:iridium_ingot"
+    }
+  },
+  "result": {
+    "item": "northstar_beyond:iridium_block"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:phobos_regolith",
+    "northstar_beyond:phobos_stone",
+    "northstar_beyond:phobos_deep_stone",
+    "northstar_beyond:carbonaceous_regolith"
+  ]
+}

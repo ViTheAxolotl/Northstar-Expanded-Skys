@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:ceres_regolith",
+    "northstar_beyond:ceres_stone",
+    "northstar_beyond:ceres_deep_stone",
+    "northstar_beyond:ceres_salt_crust",
+    "northstar_beyond:ammonia_ice"
+  ]
+}

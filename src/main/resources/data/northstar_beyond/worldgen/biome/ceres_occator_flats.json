@@ -1,0 +1,56 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "downfall": 0.0,
+  "temperature": 0.5,
+  "has_precipitation": false,
+  "effects": {
+    "fog_color": 0,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011
+  },
+  "features": [
+    [
+      "northstar_beyond:ceres_crater_small"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "northstar_beyond:ceres_platinum",
+      "northstar_beyond:ceres_salt_blob"
+    ],
+    []
+  ],
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "northstar:frozen_zombie",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "northstar:mercury_roach",
+        "weight": 20,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ]
+  }
+}

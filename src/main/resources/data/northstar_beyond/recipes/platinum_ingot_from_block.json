@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "northstar_beyond:platinum_block"
+    }
+  ],
+  "result": {
+    "item": "northstar_beyond:platinum_ingot",
+    "count": 9
+  }
+}

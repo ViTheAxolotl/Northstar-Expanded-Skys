@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "northstar_beyond:ahuna_cryo_vent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 5,
+    "salt": 81923408
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TPT",
+    "PIP",
+    "TPT"
+  ],
+  "key": {
+    "T": {
+      "item": "northstar:tungsten_sheet"
+    },
+    "P": {
+      "item": "northstar_beyond:platinum_ingot"
+    },
+    "I": {
+      "item": "northstar_beyond:iridium_ingot"
+    }
+  },
+  "result": {
+    "item": "northstar_beyond:radiation_plating",
+    "count": 4
+  }
+}

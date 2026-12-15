@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_iron"
+    },
+    {
+      "item": "create:crushed_raw_iron"
+    },
+    {
+      "item": "northstar_beyond:ammonia_ice"
+    }
+  ],
+  "results": [
+    {
+      "item": "create:crushed_raw_iron",
+      "count": 4
+    }
+  ]
+}

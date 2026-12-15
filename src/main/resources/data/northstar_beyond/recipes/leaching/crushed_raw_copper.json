@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_copper"
+    },
+    {
+      "item": "create:crushed_raw_copper"
+    },
+    {
+      "item": "northstar_beyond:ammonia_ice"
+    }
+  ],
+  "results": [
+    {
+      "item": "create:crushed_raw_copper",
+      "count": 4
+    }
+  ]
+}

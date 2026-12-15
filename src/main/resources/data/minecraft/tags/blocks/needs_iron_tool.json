@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:iridium_block",
+    "northstar_beyond:platinum_block",
+    "northstar_beyond:phobos_iridium_ore",
+    "northstar_beyond:phobos_deep_iridium_ore",
+    "northstar_beyond:deimos_iridium_ore",
+    "northstar_beyond:ceres_platinum_ore",
+    "northstar_beyond:ceres_deep_platinum_ore"
+  ]
+}

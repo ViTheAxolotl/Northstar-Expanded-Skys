@@ -1,0 +1,25 @@
+{
+  "atmosphere": {
+    "composition": [],
+    "daytime_star_brightness": 1.0,
+    "pressure_pa": 0.0
+  },
+  "average_temperature": -40.0,
+  "temperature": -40.0,
+  "dimension": "northstar_beyond:deimos",
+  "gravity": 0.4,
+  "heat_gradient": 0.0,
+  "name": "surface",
+  "planet": "northstar:deimos",
+  "sun_multiplier": {
+    "type": "northstar:arithmetic",
+    "a": {
+      "type": "northstar:light",
+      "mode": "sky_darken",
+      "normalize": true
+    },
+    "b": 1.5,
+    "mode": "mul"
+  },
+  "wind_multiplier": 0.0
+}

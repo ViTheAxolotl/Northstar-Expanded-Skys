@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "northstar_beyond"
+version = "${version}"
+displayName = "Northstar: Beyond"
+authors = "You and Claude"
+description = '''
+An addon for Create: Northstar Redux that charts the rest of the solar system. Each world has its own resources, structures and dangers, and the Space Log records your journey.
+'''
+
+[[dependencies.northstar_beyond]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.northstar_beyond]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.northstar_beyond]]
+modId = "northstar"
+mandatory = true
+versionRange = "[0.6.6,)"
+ordering = "AFTER"
+side = "BOTH"

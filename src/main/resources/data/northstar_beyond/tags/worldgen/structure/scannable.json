@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:crashed_lander",
+    "northstar_beyond:olympus_survey_camp",
+    "northstar_beyond:polar_ice_bunker",
+    "northstar_beyond:stickney_fuel_depot",
+    "northstar_beyond:groove_survey_drill",
+    "northstar_beyond:deimos_listening_post",
+    "northstar_beyond:occator_salt_works",
+    "northstar_beyond:ahuna_cryo_vent",
+    {
+      "id": "northstar:lunar_base",
+      "required": false
+    },
+    {
+      "id": "northstar:martian_base",
+      "required": false
+    }
+  ]
+}

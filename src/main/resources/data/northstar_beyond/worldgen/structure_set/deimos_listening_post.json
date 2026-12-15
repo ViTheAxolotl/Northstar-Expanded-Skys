@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "northstar_beyond:deimos_listening_post",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 81923406
+  }
+}

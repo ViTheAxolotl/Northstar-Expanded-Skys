@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "northstar:crushed_raw_tungsten"
+    },
+    {
+      "item": "northstar:crushed_raw_tungsten"
+    },
+    {
+      "item": "northstar_beyond:ammonia_ice"
+    }
+  ],
+  "results": [
+    {
+      "item": "northstar:crushed_raw_tungsten",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "northstar_beyond:raw_platinum"
+  },
+  "result": "northstar_beyond:platinum_ingot",
+  "experience": 1.0,
+  "cookingtime": 100
+}

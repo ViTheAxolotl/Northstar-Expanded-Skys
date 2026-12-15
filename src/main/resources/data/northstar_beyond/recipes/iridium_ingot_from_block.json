@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "northstar_beyond:iridium_block"
+    }
+  ],
+  "result": {
+    "item": "northstar_beyond:iridium_ingot",
+    "count": 9
+  }
+}

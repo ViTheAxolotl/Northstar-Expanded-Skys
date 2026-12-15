@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "northstar_beyond:phobos_stone",
+    "northstar_beyond:phobos_deep_stone",
+    "northstar_beyond:deimos_stone",
+    "northstar_beyond:deimos_deep_stone",
+    "northstar_beyond:ceres_stone",
+    "northstar_beyond:ceres_deep_stone",
+    "northstar_beyond:ceres_salt_crust",
+    "northstar_beyond:ammonia_ice",
+    "northstar_beyond:iridium_block",
+    "northstar_beyond:platinum_block",
+    "northstar_beyond:phobos_iridium_ore",
+    "northstar_beyond:phobos_deep_iridium_ore",
+    "northstar_beyond:deimos_iridium_ore",
+    "northstar_beyond:ceres_platinum_ore",
+    "northstar_beyond:ceres_deep_platinum_ore"
+  ]
+}
