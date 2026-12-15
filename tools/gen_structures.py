@@ -23,6 +23,18 @@ OPP = {"north": "south", "south": "north", "east": "west", "west": "east", "up":
 STEP = {"north": (0, 0, -1), "south": (0, 0, 1), "east": (1, 0, 0), "west": (-1, 0, 0), "up": (0, 1, 0), "down": (0, -1, 0)}
 
 
+# Walls, ceilings and trims use solid blocks: no framed casings and no girders.
+SOLID = {
+    "create:railway_casing": "create:industrial_iron_block",
+    "create:andesite_casing": "create:polished_cut_andesite",
+    "create:copper_casing": "create:waxed_copper_tiles",
+    "create:brass_casing": "create:polished_cut_ochrum",
+    "create:metal_girder": "create:polished_cut_deepslate",
+    "create:copper_shingles": "create:waxed_copper_shingles",
+}
+solid = lambda b: SOLID.get(b, b) if b else b
+
+
 class T:
     """Voxel canvas. Unset cells are structure void (terrain kept)."""
 
@@ -48,6 +60,7 @@ class T:
 
     def room(self, x0, y0, z0, x1, y1, z1, wall, floor=None, roof=None, corner=None):
         """Hollow box: clears the inside, then floor, roof, walls and optional corner posts."""
+        wall, roof, corner = solid(wall), solid(roof), solid(corner)
         self.box(x0, y0, z0, x1, y1, z1, "minecraft:air")
         for x in range(x0, x1 + 1):
             for y in range(y0, y1 + 1):
@@ -84,6 +97,7 @@ class T:
         floor, cells with an outside neighbour are wall (or roof from roof_y up), the rest is cleared.
         trim_every > 0 swaps every Nth slice along trim_axis for the trim block, as ribs."""
         x0, y0, z0, x1, y1, z1 = bbox
+        wall, roof, trim, floor = solid(wall), solid(roof), solid(trim), solid(floor)
         cells = {(x, y, z) for x in range(x0, x1 + 1) for y in range(y0, y1 + 1) for z in range(z0, z1 + 1) if inside(x, y, z)}
         skin = set()
         for (x, y, z) in cells:
@@ -242,7 +256,7 @@ t.set(9, 1, 9, C + "encased_fan", facing="down"); t.set(8, 1, 9, C + "fluid_tank
 for (bx, by, bz) in ((12, 6, 12), (12, 7, 12), (11, 7, 13), (13, 6, 11), (12, 8, 11)):  # hull breach
     t.set(bx, by, bz, "minecraft:air")
 t.door(9, 3, 5)
-t.set(9, 0, 5, C + "andesite_casing"); t.set(9, 1, 5, C + "andesite_casing")
+t.set(9, 0, 5, C + "polished_cut_andesite"); t.set(9, 1, 5, C + "polished_cut_andesite")
 t.ladder(9, 4, 1, 2, "north")  # attached to the hull at z=5
 for x in (8, 10):
     t.put(x, 3, 12, C + "white_seat")
@@ -422,7 +436,7 @@ t.set(4, 0, 4, M + ":carbonaceous_regolith"); t.set(6, 0, 6, M + ":phobos_deep_i
 t.shaft(5, 2, 5, "y"); t.set(5, 1, 5, C + "mechanical_drill", facing="down", waterlogged=False)
 for y in range(0, 4):
     t.set(10, y, 5, C + "andesite_ladder", facing="east", waterlogged=False)
-t.set(9, 0, 5, C + "andesite_casing"); t.set(9, 1, 5, C + "andesite_casing"); t.set(9, 2, 5, C + "andesite_casing")
+t.set(9, 0, 5, C + "polished_cut_andesite"); t.set(9, 1, 5, C + "polished_cut_andesite"); t.set(9, 2, 5, C + "andesite_casing")
 t.chest(2, 4, 8, "groove_survey_drill", facing="east")
 t.set(8, 4, 8, C + "cyan_toolbox", facing="west", waterlogged=False)
 t.set(8, 4, 2, C + "item_vault", axis="z", large=False)
@@ -443,7 +457,7 @@ for z in (8, 11, 14):
     for x in range(6, 10):
         if t.get(x, 1, z) == "minecraft:air":
             t.set(x, 1, z, NSB + "computer_rack", facing="north")
-            t.set(x, 2, z, C + "brass_casing")
+            t.set(x, 2, z, NSB + "computer_rack", facing="north")
             t.set(x, 3, z, C + "nixie_tube", double_face="floor", facing="north", waterlogged=False)
 t.set(8, 5, 11, LAMP); t.set(10, 5, 7, LAMP)
 t.put(12, 1, 6, C + "white_seat"); t.put(12, 1, 5, C + "display_board", facing="south", up=False, down=False, waterlogged=False)
@@ -510,10 +524,10 @@ sizes["occator_salt_works"] = t.save("ceres/occator_salt_works")
 # =============================================================== Ceres: Ahuna Cryo-Vent Outpost
 t = T(17, 13, 17, 18)
 t.disc(8, 0, 8, 8, f"{M}:ammonia_ice")
-t.disc(8, 1, 8, 7, C + "andesite_casing", hollow=True)
+t.disc(8, 1, 8, 7, C + "polished_cut_andesite", hollow=True)
 for y in range(2, 9):
     r = int(round(math.sqrt(max(0, 49 - (y - 1) ** 2))))
-    t.disc(8, y, 8, r, C + "framed_glass" if y > 2 else C + "andesite_casing", hollow=True)
+    t.disc(8, y, 8, r, C + "framed_glass" if y > 2 else C + "polished_cut_andesite", hollow=True)
     if r > 1:
         t.disc(8, y, 8, r - 1, "minecraft:air")
 t.disc(8, 1, 8, 6, C + "polished_cut_andesite")

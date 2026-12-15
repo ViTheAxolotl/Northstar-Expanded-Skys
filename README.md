@@ -1,4 +1,4 @@
-# Northstar: Beyond — batch 1 (v0.1.2)
+# Northstar: Beyond — batch 1 (v0.1.3)
 
 An addon for Create: Northstar Redux 0.6.6 (Forge 1.20.1, Forge 47.4+).
 This batch adds the inner system, the Mars system and the asteroid belt.
@@ -34,6 +34,10 @@ New items: Space Log, Survey Log, Data Core, raw/ingot/block iridium and platinu
 | Phobos | **Iridium tools.** Mining level above diamond, 2400 durability, speed 10. Craft them from iridium ingots on titanium sheets. The Stickney Fuel Depot hides a free Iridium Pickaxe. |
 | Deimos | **Signal Scanner.** Right-click: name, distance and direction of the nearest structure in the world you're in (works on the Moon and Mars too). One is in the Listening Post vault, and more can be crafted from a Data Core, iridium, redstone and a compass. |
 | Ceres | **Ore doubling.** In a heated Create mixer, 2 crushed ore + 1 Ammonia Ice = 4 crushed ore (iron, gold, copper, zinc, tungsten). Ammonia Ice only exists on Ceres. |
+
+## Changes in 0.1.3
+
+- Walls, ceilings and roofs use solid blocks (polished andesite, industrial iron, waxed copper tiles and shingles, Create's cut stones) instead of framed casings and girder trims. Girders remain only in real frameworks: the gantry, drill rigs and masts.
 
 ## Changes in 0.1.2
 
